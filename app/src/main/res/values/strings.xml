@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">PanarinKK_01_04</string>
+    <string name="registration">Регистрация</string>
+    <string name="name_and_pass">Введите ваш логин и пароль</string>
+    <string name="login">Логин</string>
+    <string name="password">Пароль</string>
+    <string name="sign_in">ВОЙТИ</string>
+    <string name="calculator">Кредитный калькулятор</string>
+    <string name="back_to_menu">На главное меню</string>
+    <string name="amount_question">Сколько вам нужно</string>
+    <string name="loan_sum">Сумма кредита</string>
+    <string name="min_sum">от 30 000</string>
+    <string name="max_sum">до 100 000</string>
+    <string name="term_hint">введите срок кредита</string>
+    <string name="term_description">Введите срок кредита в месяцах</string>
+    <string name="loan_term">срок кредита</string>
+    <string name="calculate">РАССЧИТАТЬ</string>
+    <string name="monthly_payment">ежемесячный платеж</string>
+    <string name="login_required">Введите логин и пароль</string>
+    <string name="amount_in_rubles">%1$d руб.</string>
+    <string name="payment_in_thousands">%1$.3f тыс. руб.</string>
+    <string name="payment_period">%1$d-%2$d мес.: %3$s</string>
+    <string name="result_amount">Сумма кредита: %1$d руб.</string>
+    <string name="result_term">Срок кредита: %1$d мес.</string>
+    <string name="result_payment_text">Ежемесячный платеж\n%1$s</string>
+</resources>

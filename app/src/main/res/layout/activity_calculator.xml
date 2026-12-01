@@ -1,0 +1,174 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/white"
+    android:focusableInTouchMode="true">
+
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="171dp">
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/btn_back"
+            android:layout_width="60dp"
+            android:layout_height="48dp"
+            android:layout_marginStart="8dp"
+            android:layout_marginTop="9dp"
+            android:background="@drawable/bank_back"
+            android:contentDescription="@string/back_to_menu"
+            app:backgroundTint="@null" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="28dp"
+            android:layout_marginTop="13dp"
+            android:text="@string/back_to_menu"
+            android:textColor="@color/black"
+            android:textSize="12sp"
+            android:textStyle="bold"
+            android:includeFontPadding="false" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="46dp"
+            android:layout_marginStart="4dp"
+            android:layout_marginTop="75dp"
+            android:gravity="center"
+            android:text="@string/calculator"
+            android:textColor="@color/black"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:includeFontPadding="false" />
+
+    </FrameLayout>
+
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:background="@color/sber_green">
+
+        <FrameLayout
+            android:layout_width="match_parent"
+            android:layout_height="70dp"
+            android:layout_marginStart="37dp"
+            android:layout_marginEnd="24dp"
+            android:layout_marginTop="34dp"
+            android:background="@drawable/bank_box_outline">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="22dp"
+                android:layout_marginStart="20dp"
+                android:layout_marginTop="9dp"
+                android:gravity="center_vertical"
+                android:text="@string/amount_question"
+                android:textColor="@color/black"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:includeFontPadding="false" />
+
+            <TextView
+                android:id="@+id/text_sum"
+                android:layout_width="wrap_content"
+                android:layout_height="21dp"
+                android:layout_gravity="end"
+                android:layout_marginEnd="10dp"
+                android:layout_marginTop="9dp"
+                android:gravity="center_vertical"
+                android:textColor="@color/black"
+                android:textSize="12sp" />
+
+            <SeekBar
+                android:id="@+id/seek_sum"
+                android:layout_width="match_parent"
+                android:layout_height="26dp"
+                android:layout_marginTop="29dp"
+                android:max="70000"
+                android:progress="25000"
+                android:thumbTint="@color/sber_green"
+                android:progressTint="@color/seekbar_track"
+                android:progressBackgroundTint="@color/seekbar_track"
+                android:contentDescription="@string/loan_sum" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="16dp"
+                android:layout_gravity="bottom"
+                android:layout_marginStart="4dp"
+                android:layout_marginBottom="9dp"
+                android:text="@string/min_sum"
+                android:textColor="@color/black"
+                android:textSize="12sp"
+                android:includeFontPadding="false" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="16dp"
+                android:layout_gravity="bottom|end"
+                android:layout_marginEnd="20dp"
+                android:layout_marginBottom="5dp"
+                android:text="@string/max_sum"
+                android:textColor="@color/black"
+                android:textSize="12sp"
+                android:includeFontPadding="false" />
+
+        </FrameLayout>
+
+        <EditText
+            android:id="@+id/edit_months"
+            android:layout_width="160dp"
+            android:layout_height="35dp"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginTop="124dp"
+            android:background="@drawable/bank_box"
+            android:gravity="center"
+            android:padding="0dp"
+            android:hint="@string/term_hint"
+            android:inputType="number"
+            android:singleLine="true"
+            android:textColor="@color/black"
+            android:textColorHint="@color/hint_text"
+            android:textSize="12sp" />
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/btn_calculate"
+            android:layout_width="match_parent"
+            android:layout_height="70dp"
+            android:layout_marginStart="30dp"
+            android:layout_marginEnd="31dp"
+            android:layout_marginTop="179dp"
+            android:background="@drawable/bank_button"
+            android:text="@string/calculate"
+            android:textColor="@color/white"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            app:backgroundTint="@null" />
+
+        <TextView
+            android:layout_width="160dp"
+            android:layout_height="55dp"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginStart="3dp"
+            android:layout_marginTop="279dp"
+            android:background="@drawable/bank_result_box"
+            android:gravity="top|center_horizontal"
+            android:paddingTop="11dp"
+            android:text="@string/monthly_payment"
+            android:textColor="@color/black"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            android:includeFontPadding="false" />
+
+    </FrameLayout>
+
+    <Space
+        android:layout_width="match_parent"
+        android:layout_height="41dp" />
+
+</LinearLayout>

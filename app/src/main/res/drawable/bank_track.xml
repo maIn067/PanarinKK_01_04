@@ -1,0 +1,7 @@
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:height="4dp" android:gravity="center_vertical">
+        <shape>
+            <solid android:color="@color/seekbar_track" />
+        </shape>
+    </item>
+</layer-list>
